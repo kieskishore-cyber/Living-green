@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-background": "#002112", "on-tertiary-fixed": "#131f00", "on-secondary-fixed": "#2c1600", "on-primary-fixed": "#00210c", "outline-variant": "#bfc9bd", "surface-container-highest": "#c2ecd1", "on-secondary-fixed-variant": "#693c00", "secondary-container": "#fea541", "surface-tint": "#106d39", "on-tertiary-fixed-variant": "#354e00", "on-secondary-container": "#6d3e00", "surface-container": "#cdf8dc", "tertiary-fixed": "#c5f177", "primary-fixed": "#a0f5b4", "error-container": "#ffdad6", "on-surface-variant": "#3f4940", "primary": "#006030", "on-primary": "#ffffff", "inverse-surface": "#103725", "tertiary": "#3e5c00", "on-secondary": "#ffffff", "on-error-container": "#93000a", "error": "#ba1a1a", "surface-dim": "#bae4c9", "on-primary-container": "#b0ffc2", "on-primary-fixed-variant": "#005228", "outline": "#6f7a6f", "primary-fixed-dim": "#84d99a", "surface-container-high": "#c8f2d6", "surface-container-low": "#d3fee2", "on-error": "#ffffff", "surface": "#e8ffee", "on-tertiary-container": "#cffc81", "inverse-primary": "#84d99a", "surface-variant": "#c2ecd1", "on-tertiary": "#ffffff", "surface-container-lowest": "#ffffff", "secondary": "#8b5000", "surface-bright": "#e8ffee", "primary-container": "#247a45", "tertiary-container": "#517600", "secondary-fixed-dim": "#ffb870", "on-surface": "#002112", "secondary-fixed": "#ffdcbe", "background": "#e8ffee", "tertiary-fixed-dim": "#a9d55f", "inverse-on-surface": "#d0fbdf" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "margin-mobile": "1rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "margin": "1.5rem", "space-sm": "0.5rem", "space-md": "1rem", "gutter": "1rem", "space-xl": "2rem", "gutter-mobile": "0.75rem" }, fontFamily: { "display-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "title-lg": ["Plus Jakarta Sans"], "price-display": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"] }, fontSize: { "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "700" }], "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "500" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "label-lg": ["15px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "700" }], "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }], "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }], "price-display": ["28px", { "lineHeight": "32px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "500" }], "label-md": ["13px", { "lineHeight": "18px", "letterSpacing": "0.02em", "fontWeight": "700" }], "label-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.03em", "fontWeight": "700" }], "headline-lg": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }] } } } };</script><style>@layer base{html,body{width:100vw;min-height:100%;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-16 px-margin-mobile flex items-center justify-between gap-space-xs"><div class="flex items-center gap-space-xs"><img alt="Living Green Market Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSrM64TXbChqYs7rSl2Qi-YXeRJO6tNfu8NPyj_RLQY38zyKo75PPujXvRNi7AZeKRrelrC8fsBs1ZMPxP5lN7pu6dMrLhQqqbqYVDuqxidIdHSBYUrxIgKpXrRmkXM7vb2r4TA-PKMCcM7D2r9tGf9PDpXmqiPkxU8mcqZegzePSrYreugaOdFjZWIE2Q7YKtM6UiMVe2sfm-eROd3X715s-39Nb7CaByjg4DwFMPTuE5ia46hw"/><div class="flex flex-col"><span class="font-label-md text-label-md text-primary leading-none">Living Green</span><span class="font-label-sm text-label-sm text-on-surface-variant font-bold leading-tight">Farmer Dashboard</span></div></div><div class="flex items-center gap-space-xs"><div class="hidden xs:flex items-center gap-1 bg-surface-container-high px-2 py-1 rounded-full text-primary font-label-sm text-label-sm"><span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span><span>Online / நேரலை</span></div><button aria-label="Switch Language" class="flex items-center justify-center min-w-[44px] h-9 px-2 bg-secondary-container text-on-secondary-container rounded-full font-label-sm text-label-sm hover:opacity-90 transition-opacity"><span>EN / தமிழ்</span></button><div class="flex items-center justify-center min-w-[44px] min-h-[44px]"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLlf-rSCZQizsoX6NcXvJfmrOU_EKHQYqPs2r_5zblPTUOb9S69yj7tIGVhg9kB8RfbyYdzfgAh8QxI9WACWnv5hKcgdYfoCxvJCpoLc9xG8oeNOvd77eI6wXYUJIfqpgqy8s4gwsLcnf6D0UCdJ3HoXhhCsCbwebCZZiG04718YoExils0AypgCFgkh88TY0zuUYZyW1fhvJg4gOIbRPPM4USRWSsoErGrQN5ikC_yalNDP_kAg"/></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-16 pb-24 bg-surface px-margin-mobile"><div class="flex flex-col w-full pb-8 space-y-4">
+<!-- Farmer Welcome & Voice Assist Ribbon -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-sm flex items-center justify-between gap-3">
+<div class="flex items-center gap-3 min-w-0">
+<div class="relative w-12 h-12 rounded-full overflow-hidden flex-shrink-0 bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Close up warm portrait of Arumugam, a friendly smiling South Indian Tamil farmer wearing a traditional white veshti and vermilion tilak in a lush green sunlit farm in Pollachi with coconut palms in soft focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjx_MrS30_XfrOQgMx6V61sshex6ft8EfVyuySXF8kIjyNhZNiZz_o0OOckcCS7X5Js4Ouc6cDmocahbh_G_50tLT1_QRHi-_1gOdskASeG_Yi84P9_wagmTqH5_S6TL2TSjHHyJ7mNM_mvqAgOKmzbetFbnkmFWlvS7XE2GXW8bJuholEU18Zq4yN2fqzmhcV5MnMQJC4bP3Un4d0itsTE7QhGC6C9YMKbXnmEGhC0dTE4b7SXA"/>
+<span class="absolute bottom-0 right-0 w-3.5 h-3.5 bg-primary rounded-full ring-2 ring-surface-container-lowest"></span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-headline-sm text-on-surface truncate">ஆறுமுகம் / Arumugam</span>
+<span class="material-symbols-outlined text-primary text-[18px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">பொள்ளாச்சி கிராமம் • Pollachi Village</span>
+</div>
+</div>
+<!-- Audio Assist Button for Field & Non-reading Farmers -->
+<button aria-label="Read Screen Aloud" class="flex-shrink-0 flex items-center gap-1.5 bg-surface-container-high hover:bg-surface-container-highest active:scale-95 transition-all px-3 py-2 rounded-full text-primary min-h-[44px]" id="readAloudBtn">
+<span class="material-symbols-outlined text-[20px] text-primary" id="speakerIcon">volume_up</span>
+<span class="font-label-sm text-label-sm leading-tight text-left">குரல்<br/><span class="opacity-80">Read</span></span>
+</button>
+</div>
+<!-- Quick Earnings & Mandi Comparison Widget -->
+<div class="bg-gradient-to-br from-surface-container-lowest to-surface-container rounded-xl p-4 shadow-sm space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5 text-primary">
+<span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span class="font-label-md text-label-md uppercase tracking-wider">இன்றைய வருமானம் • Today's Earnings</span>
+</div>
+<span class="bg-surface-container-highest text-primary font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">வங்கிக்கு சென்றது • Settled</span>
+</div>
+<div class="flex items-baseline justify-between pt-1">
+<div>
+<div class="flex items-baseline gap-1">
+<span class="font-price-display text-price-display text-primary">₹14,850</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-bold">நிகர தொகை</span>
+</div>
+<p class="font-label-sm text-label-sm text-tertiary font-bold flex items-center gap-1 mt-0.5">
+<span class="material-symbols-outlined text-[16px]">trending_up</span>
+          மண்டி புரோக்கரை விட +28% கூடுதல் லாபம்
+        </p>
+</div>
+<div class="bg-surface-container-highest px-3 py-2 rounded-lg text-right">
+<span class="block font-headline-sm text-headline-sm text-on-surface leading-none">6</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">மொத்த விற்பனை<br/>Bulk Orders</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest/80 rounded-lg p-2.5 flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">local_shipping</span>
+        6 நேரடி வண்டிகள் நிறைவடைந்தன
+      </span>
+<span class="text-primary font-bold">100% நேரடி பணம்</span>
+</div>
+</div>
+<!-- 4 Enormous Touch-Friendly Primary Action Tiles (Min 68px tall for rough/muddy fingers) -->
+<div class="grid grid-cols-2 gap-2.5">
+<!-- Action 1: Instant Camera Sell (Orange Glow) -->
+<a class="relative overflow-hidden bg-secondary-container text-on-secondary-container p-3.5 rounded-xl shadow-md min-h-[76px] flex flex-col justify-between active:scale-98 transition-transform" href="#fast-listing-card">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-full bg-on-secondary-container/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">photo_camera</span>
+</div>
+<span class="bg-white/90 text-on-secondary-container text-[10px] font-bold px-2 py-0.5 rounded-full uppercase tracking-tight">1-நிமிடம் • Fast</span>
+</div>
+<div class="mt-2">
+<span class="font-label-lg text-label-lg block leading-tight text-on-secondary-container">காய் விற்க</span>
+<span class="font-label-sm text-label-sm text-on-secondary-container/90">Sell Vegetables</span>
+</div>
+</a>
+<!-- Action 2: Active Lots -->
+<button class="bg-surface-container-lowest text-on-surface p-3.5 rounded-xl shadow-sm min-h-[76px] flex flex-col justify-between text-left active:scale-98 transition-transform">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]">inventory_2</span>
+</div>
+<span class="bg-surface-container text-primary text-[11px] font-bold px-2 py-0.5 rounded-full">4 இருப்பு</span>
+</div>
+<div class="mt-2">
+<span class="font-label-lg text-label-lg block leading-tight text-on-surface">நேரடி இருப்புகள்</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Active Listings (4)</span>
+</div>
+</button>
+<!-- Action 3: Buyer Orders -->
+<button class="bg-surface-container-lowest text-on-surface p-3.5 rounded-xl shadow-sm min-h-[76px] flex flex-col justify-between text-left active:scale-98 transition-transform">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed-variant">
+<span class="material-symbols-outlined text-[24px]">shopping_bag</span>
+</div>
+<span class="bg-error-container text-on-error-container text-[11px] font-bold px-2 py-0.5 rounded-full">2 அனுப்ப தயார்</span>
+</div>
+<div class="mt-2">
+<span class="font-label-lg text-label-lg block leading-tight text-on-surface">வந்த ஆர்டர்கள்</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Buyer Orders (2)</span>
+</div>
+</button>
+<!-- Action 4: Tamil Voice Help Assistant -->
+<button class="bg-primary-container text-on-primary p-3.5 rounded-xl shadow-sm min-h-[76px] flex flex-col justify-between text-left active:scale-98 transition-transform" id="voiceHelpTrigger">
+<div class="flex items-center justify-between">
+<div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-[24px]">mic</span>
+</div>
+<span class="bg-white/20 text-white text-[10px] font-bold px-2 py-0.5 rounded-full uppercase">தமிழ் AI</span>
+</div>
+<div class="mt-2">
+<span class="font-label-lg text-label-lg block leading-tight text-white">உதவி குரல்</span>
+<span class="font-label-sm text-label-sm text-white/90">Touch &amp; Speak Help</span>
+</div>
+</button>
+</div>
+<!-- Interactive Camera-First Fast Listing Flow Card -->
+<div class="bg-surface-container-lowest rounded-xl p-4 shadow-md space-y-4" id="fast-listing-card">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[26px]">center_focus_strong</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface leading-tight">விரைவு கேமரா பட்டியல்</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Instant Camera Produce Listing</span>
+</div>
+</div>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm px-2.5 py-1 rounded-full flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-ping"></span>
+        AI அங்கீகாரம்
+      </span>
+</div>
+<!-- Live Produce Photo Preview Frame -->
+<div class="relative w-full h-52 rounded-xl overflow-hidden bg-on-background/5">
+<img class="w-full h-full object-cover" data-alt="Crisp vibrant top-angle shot of freshly harvested deep-red organic country tomatoes, some with dew droplets, piled generously inside a traditional woven palm-leaf basket under gentle morning sun in an open Tamil Nadu farm shed." id="producePreview" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBLK8S987CIQwK3wDL-KanYiabYtqE9Fz1UIr0Kc1_VipXvvX2G1_h3VEqP6aE4cDbSBmFS6pSIVyl-PVNQCcL-6_FfnO-wRASzka6dODq4heMcKS5tlUgZB2_MYmSVI1bUhXg-0BMWmAUHwfw8nQf1b8uCIwiDQqM7ZRVOwKAwoXdnHHxwl8wrtGnf3m3ygMpZl-Gk6mmuR9ouBmsS-HFjrGt0WzGMKhUQ6ycKest12vnXAKE0hA"/>
+<!-- Overlay badges & Retake Trigger -->
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 via-transparent to-transparent flex flex-col justify-between p-3">
+<div class="flex justify-between items-start">
+<span class="bg-surface-container-lowest/90 backdrop-blur text-primary font-label-sm text-label-sm px-2.5 py-1 rounded-full shadow-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[15px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            நாட்டு தக்காளி கண்டறியப்பட்டது
+          </span>
+<button class="bg-surface-container-lowest/90 backdrop-blur text-on-surface p-2 rounded-full shadow-md min-w-[40px] min-h-[40px] flex items-center justify-center active:scale-90 transition-transform" title="Retake Photo">
+<span class="material-symbols-outlined text-[20px]">flip_camera_ios</span>
+</button>
+</div>
+<div class="flex items-end justify-between">
+<div class="text-white">
+<span class="font-label-sm text-label-sm block opacity-90">தரப் பிரிவு • AI Detected Grade</span>
+<span class="font-headline-sm text-headline-sm font-bold text-tertiary-fixed">Grade A1 (நாட்டு நயம்)</span>
+</div>
+<button class="bg-white/20 backdrop-blur hover:bg-white/30 text-white font-label-sm text-label-sm px-3 py-1.5 rounded-lg flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">photo_library</span>
+            மாற்று
+          </button>
+</div>
+</div>
+</div>
+<!-- Quick Tap Produce Chips -->
+<div>
+<label class="font-label-sm text-label-sm text-on-surface-variant block mb-2 font-bold">காய்கறி தேர்வு செய்க • Select Produce</label>
+<div class="grid grid-cols-4 gap-1.5 text-center">
+<!-- Tomato (Active) -->
+<button class="produce-chip bg-primary text-on-primary rounded-xl p-2 flex flex-col items-center justify-center shadow-sm">
+<div class="w-10 h-10 rounded-full overflow-hidden mb-1">
+<img class="w-full h-full object-cover" data-alt="Single fresh shiny Indian Country Tomato with green stem, studio quality lighting on neutral farm background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCVfY5Bi0exbmA78xkHfkMHZ9CTMXkSilqgWioFVcK_fANhS0VIc2Kgng2jm6TKZ0IC5LkugnHsag4Q_GxPTKsySvBxIf_uDk9S9vlxpn_mVPB01KxQ3m199oU8k8e0XwEo6gE8AmYR1YtwH29gyzP4nZW0EnF0Pfr5Yd-OnRexRgqcIgsV9WCO_HkXm9gYZatI493yQGIXM91jrYPxr_GaHrTqEeUE5Ld44SSKhLbqI-xBBhkw0g"/>
+</div>
+<span class="font-label-sm text-label-sm font-bold leading-tight">தக்காளி</span>
+<span class="text-[10px] opacity-80">Tomato</span>
+</button>
+<!-- Small Onion -->
+<button class="produce-chip bg-surface-container text-on-surface rounded-xl p-2 flex flex-col items-center justify-center">
+<div class="w-10 h-10 rounded-full overflow-hidden mb-1">
+<img class="w-full h-full object-cover" data-alt="Small pile of peeled and unpeeled South Indian shallots small red onions, authentic rustic farm texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMAPeycjXxUf44ZvnOz3EXp6r1pbh3AAaupWmQQzISJa719AMX_rgeX7IXjY6nOeTH3yletV33HcIS6xWby03aGTLNGn1kJ9lxFsas2fzKLvpy58iu3E-e8fqQhL4GpQveWUNY5E3Qz5dmVAU2FKQVbpRKAnh5slYHY2jPHqKpNswMWn_IT2VpD_i9yQmcaL0Jwfl4_TxFyK_Qp-xZYhQsmT8Y_kNCNWGPpE2v91qQskN8rTEPVg"/>
+</div>
+<span class="font-label-sm text-label-sm font-bold leading-tight">சின்ன வெங்காயம்</span>
+<span class="text-[10px] opacity-75">Shallots</span>
+</button>
+<!-- Green Chilli -->
+<button class="produce-chip bg-surface-container text-on-surface rounded-xl p-2 flex flex-col items-center justify-center">
+<div class="w-10 h-10 rounded-full overflow-hidden mb-1">
+<img class="w-full h-full object-cover" data-alt="Cluster of vibrant spicy South Indian long green chillies, harvested fresh from soil." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMs8uYGab_Gs57hBxwh4MccaqHk3U1pi_UgKQiNcEUJdIyIsOUFqIAzTrd84yzzAxT3CEANO128BwXddTyCp7EmDNFsj3R3IuUG9PdL8RrqSiTd_fMQKUF9G1QJEQqiM0HmBDsau7b-YV-MQeHkGwAUM40ERqGRpRfcHDdsOBswF6P2K2yG6NX9p5OyCxZrDbP0vwhPItKmjpy3C81gYtpSFSSYC6Lj1Vz5QDJMPZi6AB47vS9XQ"/>
+</div>
+<span class="font-label-sm text-label-sm font-bold leading-tight">பச்சை மிளகாய்</span>
+<span class="text-[10px] opacity-75">Chilli</span>
+</button>
+<!-- Ladies Finger -->
+<button class="produce-chip bg-surface-container text-on-surface rounded-xl p-2 flex flex-col items-center justify-center">
+<div class="w-10 h-10 rounded-full overflow-hidden mb-1">
+<img class="w-full h-full object-cover" data-alt="Crisp tender green ladies finger okra pods neatly placed, natural farm lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5LsxDNDosTe1Ix-EBTV8NpXh0HKoWCRfQltSHGBDoHiHYZyDFmfX1IDtMNUkHiUoL0WDuaNvpn4VhYyUY-nTxTi-J7y2DhR31cMtXvpydrCSHkXFQ1Ce0i1AS5YKsMy8EOI6pQ-FcbIiXIIVkccz1NsUyvzm3NRkR_nDthfeA6PLGu_9kYN-yikVbN0kZlOowX8agwFru_82SPlWYMrSvGlHdXpwe5rLYAKQFKkC0lgg2mwnGrQ"/>
+</div>
+<span class="font-label-sm text-label-sm font-bold leading-tight">வெண்டைக்காய்</span>
+<span class="text-[10px] opacity-75">Okra</span>
+</button>
+</div>
+</div>
+<!-- Stepped Quantity Selector -->
+<div class="bg-surface-container-low rounded-xl p-3">
+<div class="flex items-center justify-between mb-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant font-bold">மொத்த எடை • Total Quantity</label>
+<span class="font-label-sm text-label-sm text-primary font-bold">10 பெட்டிகள் / Crates</span>
+</div>
+<div class="flex items-center justify-between gap-2">
+<button aria-label="Decrease 50 kg" class="w-14 h-14 bg-surface-container-highest active:bg-surface-container text-on-surface font-headline-md text-headline-md rounded-xl flex items-center justify-center shadow-sm select-none" id="qtyMinus">-50</button>
+<div class="flex-1 text-center bg-surface-container-lowest rounded-xl py-2 shadow-inner">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-primary font-extrabold block" id="qtyDisplay">500</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold uppercase tracking-wider">கிலோகிராம் / KG</span>
+</div>
+<button aria-label="Increase 50 kg" class="w-14 h-14 bg-primary text-on-primary active:bg-primary-container font-headline-md text-headline-md rounded-xl flex items-center justify-center shadow-sm select-none" id="qtyPlus">+50</button>
+</div>
+</div>
+<!-- Selling Deadline Pill with Live Countdown -->
+<div class="bg-secondary-fixed/50 rounded-xl p-3 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[22px]">timer</span>
+<div>
+<span class="font-label-sm text-label-sm text-on-secondary-fixed-variant font-bold block leading-tight">விற்பனை கெடு • Sell Deadline</span>
+<span class="font-label-md text-label-md text-on-secondary-fixed font-extrabold">இன்று மாலை 4:00 PM</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest px-2.5 py-1 rounded-lg text-right">
+<span class="font-label-sm text-label-sm text-error font-extrabold block" id="deadlineClock">02h : 18m : 42s</span>
+<span class="text-[9px] text-on-surface-variant font-bold">மீதம் உள்ள நேரம்</span>
+</div>
+</div>
+<!-- Price Input & Instant Financial Transparency Breakdown -->
+<div class="space-y-2">
+<div class="flex items-center justify-between">
+<label class="font-label-sm text-label-sm text-on-surface-variant font-bold">உங்கள் விலை • Your Price Per KG</label>
+<span class="font-label-sm text-label-sm text-tertiary font-bold">மண்டி விலை: ₹24</span>
+</div>
+<div class="relative flex items-center">
+<span class="absolute left-4 font-headline-md text-headline-md text-on-surface">₹</span>
+<input class="w-full h-14 pl-10 pr-16 bg-surface-container-lowest rounded-xl text-headline-md font-headline-md text-on-surface font-bold focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="priceInput" max="200" min="5" type="number" value="28"/>
+<span class="absolute right-4 font-label-md text-label-md text-on-surface-variant font-bold">/ KG</span>
+</div>
+<!-- Financial Breakdown Card -->
+<div class="bg-surface-container rounded-xl p-3 space-y-2 text-on-surface">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>மொத்த மதிப்பு (Gross Total):</span>
+<span class="font-bold text-on-surface" id="grossDisplay">₹14,000</span>
+</div>
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>தள கட்டணம் (2% Living Green Service):</span>
+<span class="font-bold text-error" id="feeDisplay">- ₹280</span>
+</div>
+<div class="pt-1.5 flex justify-between items-baseline">
+<div>
+<span class="font-label-md text-label-md font-extrabold text-primary block leading-none">வங்கிக்கு வரும் நிகர தொகை:</span>
+<span class="text-[10px] text-on-surface-variant font-bold">Net Direct Bank / UPI Payout</span>
+</div>
+<span class="font-headline-sm text-headline-sm font-extrabold text-primary" id="netDisplay">₹13,720</span>
+</div>
+</div>
+</div>
+<!-- Massive Green Action CTA (64px target for rapid listing) -->
+<button class="w-full min-h-[64px] bg-primary hover:bg-primary-container text-on-primary rounded-xl shadow-md flex items-center justify-center gap-2 active:scale-98 transition-all px-4" id="publishListingBtn">
+<span class="material-symbols-outlined text-[28px]">storefront</span>
+<div class="text-left">
+<span class="font-label-lg text-label-lg block leading-tight">உடனடியாக 48 கடைகளுக்கு வெளியிடு</span>
+<span class="font-label-sm text-label-sm opacity-90 block">Publish to 48 Nearby Mandi &amp; Retailers</span>
+</div>
+</button>
+</div>
+<!-- Active Produce Lots & Buyer Live Bids Feed -->
+<div class="space-y-3 pt-2">
+<div class="flex items-center justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface leading-tight">நேரலை இருப்புகள் &amp; ஏலம்</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Live Lots on Market (4 Active)</span>
+</div>
+<button class="font-label-sm text-label-sm text-primary font-bold hover:underline">அனைத்தும் பார் • View All</button>
+</div>
+<!-- Lot Card 1: Small Onions -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm space-y-3">
+<div class="flex gap-3">
+<div class="w-20 h-20 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="South Indian fresh small shallot red onions in jute sack ready for mandi auction, clean sunlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWT2ymd9XYlw_6lXIQZIeyuepuX6eTOM1Xu3Vel3UYpPOJXmbTfD7zroIunwFAz8doXA1TG9kaJ_LgNbse9Pwh3g-mQntk2T6fgVf2bpY0rSxgtwVZI_0DCGLe8WM-cR8RucMFlmMpvNwWlK0fntHIwORVnHDR8Bj3nYr8d43Pctb7OjMe_Bi7DD6rKq4UDOmvVeQRZdmJQwelg6_qQZZGAzzpX4e9YsspfZaHEOjRfJqzED6gJA"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<h4 class="font-title-lg text-title-lg text-on-surface truncate">சின்ன வெங்காயம் (Shallots)</h4>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm px-2 py-0.5 rounded">Grade A</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">அளவு: <strong class="text-on-surface">350 KG</strong> • பொள்ளாச்சி</p>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-title-lg text-title-lg text-primary font-extrabold">₹62/KG</span>
+<span class="text-[11px] text-error font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">schedule</span> 1h 12m மீதம்
+            </span>
+</div>
+</div>
+</div>
+<!-- Current Top Bid Alert Banner -->
+<div class="bg-surface-container-low rounded-lg p-2.5 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]">handshake</span>
+<div>
+<span class="font-label-sm text-label-sm font-bold text-on-surface block leading-tight">ஈரோடு ரமேஷ் மளிகை (Erode Retailer)</span>
+<span class="text-[10px] text-on-surface-variant">முழு லாட்டையும் வாங்க முன்வருகிறார்</span>
+</div>
+</div>
+<button class="bg-secondary text-on-secondary px-3 py-1.5 rounded-lg font-label-sm text-label-sm font-bold active:scale-95 transition-transform">
+          ஏற்கவும் • Accept ₹21,700
+        </button>
+</div>
+</div>
+<!-- Lot Card 2: Green Chillies -->
+<div class="bg-surface-container-lowest rounded-xl p-3.5 shadow-sm space-y-3">
+<div class="flex gap-3">
+<div class="w-20 h-20 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Spicy fresh South Indian green chillies in a green plastic crate, farm produce wholesale inspection." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjT3nKgc1hI7Ha6tMJ52_eqdhZheBQaT4dpy7E_RpHYNZl8R8ZE-xITMMMyOxD7oGtBtVJday4FqilKUgC0fGkQJOIQYHWJDVanJtqivjIC0RMtvzq2NSImRd_jf8_nj0RrrZej84EibtmYn78JUS2La69JNwSMaMbEzDkZUd04MR_M7ZM5oPIna27qI5dGzTz_SgaaLhKnedr8uvwaikMoVRtM8IG4qM-UePuqyJ5tJvyvx59qQ"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-start justify-between gap-1">
+<h4 class="font-title-lg text-title-lg text-on-surface truncate">பச்சை மிளகாய் (G4 Chilli)</h4>
+<span class="bg-surface-container-highest text-primary font-label-sm text-label-sm px-2 py-0.5 rounded">Grade A1</span>
+</div>
+<p class="font-label-sm text-label-sm text-on-surface-variant mt-0.5">அளவு: <strong class="text-on-surface">150 KG</strong> • உடுமலை</p>
+<div class="flex items-baseline gap-2 mt-1">
+<span class="font-title-lg text-title-lg text-primary font-extrabold">₹45/KG</span>
+<span class="text-[11px] text-on-surface-variant font-bold flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">local_shipping</span> வாகனம் தயாராக உள்ளது
+            </span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-2.5 flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface">3 சில்லறை வியாபாரிகள் பார்வையிடுகின்றனர்</span>
+<button class="bg-surface-container text-primary px-3 py-1.5 rounded-lg font-label-sm text-label-sm font-bold active:scale-95">
+          விலை மாற்று
+        </button>
+</div>
+</div>
+</div>
+<!-- Voice Assistant Floating Bottom Drawer / Modal Trigger simulation -->
+<div class="hidden fixed inset-x-0 bottom-20 z-40 px-4 pb-2" id="voiceModal">
+<div class="bg-inverse-surface text-inverse-on-surface p-4 rounded-2xl shadow-xl flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center animate-pulse">
+<span class="material-symbols-outlined text-white text-[22px]">mic</span>
+</div>
+<div>
+<span class="font-label-md text-label-md font-bold block text-primary-fixed">கேட்கிறது... பேசுங்கள்</span>
+<span class="text-[11px] opacity-80">"500 கிலோ தக்காளி 28 ரூபாய்க்கு பதிவு செய்"</span>
+</div>
+</div>
+<button class="text-white/70 hover:text-white p-1" id="closeVoiceModal">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    // Stepped Quantity Logic
+    const qtyDisplay = document.getElementById('qtyDisplay');
+    const qtyMinus = document.getElementById('qtyMinus');
+    const qtyPlus = document.getElementById('qtyPlus');
+    const priceInput = document.getElementById('priceInput');
+    const grossDisplay = document.getElementById('grossDisplay');
+    const feeDisplay = document.getElementById('feeDisplay');
+    const netDisplay = document.getElementById('netDisplay');
+
+    let currentQty = 500;
+
+    function updateFinancials() {
+      const price = parseFloat(priceInput.value) || 0;
+      const gross = currentQty * price;
+      const fee = Math.round(gross * 0.02);
+      const net = gross - fee;
+
+      grossDisplay.textContent = '₹' + gross.toLocaleString('en-IN');
+      feeDisplay.textContent = '- ₹' + fee.toLocaleString('en-IN');
+      netDisplay.textContent = '₹' + net.toLocaleString('en-IN');
+      qtyDisplay.textContent = currentQty;
+    }
+
+    if (qtyMinus && qtyPlus && priceInput) {
+      qtyMinus.addEventListener('click', function() {
+        if (currentQty > 50) {
+          currentQty -= 50;
+          updateFinancials();
+        }
+      });
+
+      qtyPlus.addEventListener('click', function() {
+        currentQty += 50;
+        updateFinancials();
+      });
+
+      priceInput.addEventListener('input', updateFinancials);
+    }
+
+    // Produce Chip Selection
+    const chips = document.querySelectorAll('.produce-chip');
+    chips.forEach(chip => {
+      chip.addEventListener('click', function() {
+        chips.forEach(c => {
+          c.classList.remove('bg-primary', 'text-on-primary');
+          c.classList.add('bg-surface-container', 'text-on-surface');
+        });
+        this.classList.remove('bg-surface-container', 'text-on-surface');
+        this.classList.add('bg-primary', 'text-on-primary');
+      });
+    });
+
+    // Voice Modal Micro-interaction
+    const voiceTrigger = document.getElementById('voiceHelpTrigger');
+    const voiceModal = document.getElementById('voiceModal');
+    const closeVoice = document.getElementById('closeVoiceModal');
+
+    if (voiceTrigger && voiceModal && closeVoice) {
+      voiceTrigger.addEventListener('click', function() {
+        voiceModal.classList.toggle('hidden');
+      });
+      closeVoice.addEventListener('click', function() {
+        voiceModal.classList.add('hidden');
+      });
+    }
+
+    // Audio Read Aloud button feedback
+    const readBtn = document.getElementById('readAloudBtn');
+    const speakerIcon = document.getElementById('speakerIcon');
+    if (readBtn && speakerIcon) {
+      readBtn.addEventListener('click', function() {
+        speakerIcon.textContent = speakerIcon.textContent === 'volume_up' ? 'record_voice_over' : 'volume_up';
+        readBtn.classList.toggle('bg-primary');
+        readBtn.classList.toggle('text-on-primary');
+      });
+    }
+
+    // Simple countdown timer tick
+    const clockEl = document.getElementById('deadlineClock');
+    if (clockEl) {
+      let seconds = 8322; // ~2h 18m 42s
+      setInterval(function() {
+        if (seconds > 0) {
+          seconds--;
+          const h = Math.floor(seconds / 3600).toString().padStart(2, '0');
+          const m = Math.floor((seconds % 3600) / 60).toString().padStart(2, '0');
+          const s = (seconds % 60).toString().padStart(2, '0');
+          clockEl.textContent = `${h}h : ${m}m : ${s}s`;
+        }
+      }, 1000);
+    }
+
+    // Publish Confirmation
+    const publishBtn = document.getElementById('publishListingBtn');
+    if (publishBtn) {
+      publishBtn.addEventListener('click', function() {
+        const originalHTML = publishBtn.innerHTML;
+        publishBtn.innerHTML = `
+          <span class="material-symbols-outlined text-[28px] animate-spin">refresh</span>
+          <div class="text-left">
+            <span class="font-label-lg text-label-lg block leading-tight">வெளியிடப்படுகிறது...</span>
+            <span class="font-label-sm text-label-sm opacity-90 block">Broadcasting to Mandi Retailers...</span>
+          </div>
+        `;
+        setTimeout(function() {
+          publishBtn.innerHTML = `
+            <span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+            <div class="text-left">
+              <span class="font-label-lg text-label-lg block leading-tight">வெற்றிகரமாக வெளியிடப்பட்டது!</span>
+              <span class="font-label-sm text-label-sm opacity-90 block">Batch Listed! 48 buyers notified</span>
+            </div>
+          `;
+          publishBtn.classList.remove('bg-primary');
+          publishBtn.classList.add('bg-tertiary');
+        }, 1200);
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/95 backdrop-blur-xl shadow-[0_-4px_24px_rgba(23,61,42,0.08)]" data-active-classes="text-primary-container font-label-sm font-bold bg-surface-container rounded-xl"><div class="flex items-center justify-around h-20 px-space-xs"><a aria-label="Home" class="flex flex-col items-center justify-center min-w-[54px] min-h-[48px] py-1 px-1 rounded-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="welcome-role-select" href="#"><span class="material-symbols-outlined text-[22px]">agriculture</span><span class="font-label-sm text-[11px] leading-tight text-center">Home</span><span class="font-label-sm text-[9px] opacity-80 leading-tight text-center">முகப்பு</span></a><a aria-current="page" aria-label="Farmer" class="flex flex-col items-center justify-center min-w-[54px] min-h-[48px] py-1 px-1 transition-colors text-primary-container font-label-sm font-bold bg-surface-container rounded-xl" data-path="farmer-dashboard" href="#"><span class="material-symbols-outlined text-[22px]">potted_plant</span><span class="font-label-sm text-[11px] leading-tight text-center">Farmer</span><span class="font-label-sm text-[9px] opacity-80 leading-tight text-center">விவசாயி</span></a><a aria-label="Sell Fast" class="flex flex-col items-center justify-center min-w-[54px] min-h-[48px] py-1 px-1 rounded-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="sell-fast-listing" href="#"><div class="bg-secondary-container text-on-secondary-container rounded-full p-1 flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-[20px]">add</span></div><span class="font-label-sm text-[11px] leading-tight text-center text-secondary">Sell</span><span class="font-label-sm text-[9px] opacity-80 leading-tight text-center text-secondary">விற்பனை</span></a><a aria-label="Market" class="flex flex-col items-center justify-center min-w-[54px] min-h-[48px] py-1 px-1 rounded-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="shopkeeper-feed" href="#"><span class="material-symbols-outlined text-[22px]">storefront</span><span class="font-label-sm text-[11px] leading-tight text-center">Market</span><span class="font-label-sm text-[9px] opacity-80 leading-tight text-center">சந்தை</span></a><a aria-label="Orders" class="flex flex-col items-center justify-center min-w-[54px] min-h-[48px] py-1 px-1 rounded-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="orders-tracking" href="#"><span class="material-symbols-outlined text-[22px]">local_shipping</span><span class="font-label-sm text-[11px] leading-tight text-center">Orders</span><span class="font-label-sm text-[9px] opacity-80 leading-tight text-center">ஆர்டர்கள்</span></a></div></nav></body></html>
